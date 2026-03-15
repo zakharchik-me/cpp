@@ -1,0 +1,64 @@
+name: Autograding Tests
+'on':
+- push
+- repository_dispatch
+permissions:
+  checks: write
+  actions: read
+  contents: read
+jobs:
+  run-autograding-tests:
+    runs-on: ubuntu-latest
+    if: github.actor != 'github-classroom[bot]'
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v4
+    - name: Run unit test trace
+      id: run-unit-test-trace
+      uses: classroom-resources/autograding-command-grader@v1
+      with:
+        test-name: Run unit test trace
+        setup-command: mkdir -p build; cd build; cmake .. -DCMAKE_BUILD_TYPE=Release;
+          cmake --build .;
+        command: cd build; ctest -R trace
+        timeout: 5
+        max-score: 25
+    - name: Run unit test sort
+      id: run-unit-test-sort
+      uses: classroom-resources/autograding-command-grader@v1
+      with:
+        test-name: Run unit test sort
+        setup-command: mkdir -p build; cd build; cmake .. -DCMAKE_BUILD_TYPE=Release;
+          cmake --build .;
+        command: cd build; ctest -R sort
+        timeout: 5
+        max-score: 25
+    - name: Run unit unique
+      id: run-unit-unique
+      uses: classroom-resources/autograding-command-grader@v1
+      with:
+        test-name: Run unit unique
+        setup-command: mkdir -p build; cd build; cmake .. -DCMAKE_BUILD_TYPE=Release;
+          cmake --build .;
+        command: cd build; ctest -R unique
+        timeout: 5
+        max-score: 25
+    - name: Run unit max square
+      id: run-unit-max-square
+      uses: classroom-resources/autograding-command-grader@v1
+      with:
+        test-name: Run unit max square
+        setup-command: mkdir -p build; cd build; cmake .. -DCMAKE_BUILD_TYPE=Release;
+          cmake --build .;
+        command: cd build; ctest -R max_square
+        timeout: 5
+        max-score: 25
+    - name: Autograding Reporter
+      uses: classroom-resources/autograding-grading-reporter@v1
+      env:
+        RUN-UNIT-TEST-TRACE_RESULTS: "${{steps.run-unit-test-trace.outputs.result}}"
+        RUN-UNIT-TEST-SORT_RESULTS: "${{steps.run-unit-test-sort.outputs.result}}"
+        RUN-UNIT-UNIQUE_RESULTS: "${{steps.run-unit-unique.outputs.result}}"
+        RUN-UNIT-MAX-SQUARE_RESULTS: "${{steps.run-unit-max-square.outputs.result}}"
+      with:
+        runners: run-unit-test-trace,run-unit-test-sort,run-unit-unique,run-unit-max-square

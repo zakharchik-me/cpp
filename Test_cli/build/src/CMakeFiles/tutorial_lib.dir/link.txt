@@ -1,0 +1,2 @@
+/usr/bin/ar qc libtutorial_lib.a CMakeFiles/tutorial_lib.dir/tutorial/message.cpp.o
+/usr/bin/ranlib libtutorial_lib.a

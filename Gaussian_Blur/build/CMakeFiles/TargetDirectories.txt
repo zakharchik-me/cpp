@@ -1,0 +1,7 @@
+/home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/CMakeFiles/test.dir
+/home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/CMakeFiles/edit_cache.dir
+/home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/CMakeFiles/rebuild_cache.dir
+/home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/CMakeFiles/blur.dir
+/home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/CMakeFiles/test.dir
+/home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/CMakeFiles/edit_cache.dir
+/home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/CMakeFiles/rebuild_cache.dir

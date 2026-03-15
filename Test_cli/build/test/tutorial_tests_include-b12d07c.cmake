@@ -1,0 +1,5 @@
+if(EXISTS "/home/daniil/CLionProjects/ITMO_course/cpp25-ha-0-tutorial-zakharchik-me/build/test/tutorial_tests_tests-b12d07c.cmake")
+  include("/home/daniil/CLionProjects/ITMO_course/cpp25-ha-0-tutorial-zakharchik-me/build/test/tutorial_tests_tests-b12d07c.cmake")
+else()
+  add_test(tutorial_tests_NOT_BUILT-b12d07c tutorial_tests_NOT_BUILT-b12d07c)
+endif()

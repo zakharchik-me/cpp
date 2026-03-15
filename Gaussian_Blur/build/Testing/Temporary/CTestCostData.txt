@@ -1,0 +1,5 @@
+blur_test_5 2 1.16187
+blur_test_15 2 1.23717
+blur_test_30 2 1.17906
+blur_test_75 2 1.34422
+---

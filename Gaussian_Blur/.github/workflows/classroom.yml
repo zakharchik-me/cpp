@@ -1,0 +1,64 @@
+name: Autograding Tests
+'on':
+- push
+- repository_dispatch
+permissions:
+  checks: write
+  actions: read
+  contents: read
+jobs:
+  run-autograding-tests:
+    runs-on: ubuntu-22.04
+    if: github.actor != 'github-classroom[bot]'
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v4
+    - name: Run test fuzz 5
+      id: run-test-fuzz-5
+      uses: classroom-resources/autograding-command-grader@v1
+      with:
+        test-name: Run test fuzz 5
+        setup-command: mkdir -p build; cd build; cmake .. -DCMAKE_BUILD_TYPE=Release;
+          cmake --build .;
+        command: cd build/test; ./smoke_test.sh ../src/blur 5%
+        timeout: 10
+        max-score: 25
+    - name: Run test fuzz 15
+      id: run-test-fuzz-15
+      uses: classroom-resources/autograding-command-grader@v1
+      with:
+        test-name: Run test fuzz 15
+        setup-command: mkdir -p build; cd build; cmake .. -DCMAKE_BUILD_TYPE=Release;
+          cmake --build .;
+        command: cd build/test; ./smoke_test.sh ../src/blur 15%
+        timeout: 10
+        max-score: 25
+    - name: Run test fuzz 30
+      id: run-test-fuzz-30
+      uses: classroom-resources/autograding-command-grader@v1
+      with:
+        test-name: Run test fuzz 30
+        setup-command: mkdir -p build; cd build; cmake .. -DCMAKE_BUILD_TYPE=Release;
+          cmake --build .;
+        command: cd build/test; ./smoke_test.sh ../src/blur 30%
+        timeout: 10
+        max-score: 25
+    - name: Run test fuzz 75
+      id: run-test-fuzz-75
+      uses: classroom-resources/autograding-command-grader@v1
+      with:
+        test-name: Run test fuzz 75
+        setup-command: mkdir -p build; cd build; cmake .. -DCMAKE_BUILD_TYPE=Release;
+          cmake --build .;
+        command: cd build/test; ./smoke_test.sh ../src/blur 75%
+        timeout: 10
+        max-score: 25
+    - name: Autograding Reporter
+      uses: classroom-resources/autograding-grading-reporter@v1
+      env:
+        RUN-TEST-FUZZ-5_RESULTS: "${{steps.run-test-fuzz-5.outputs.result}}"
+        RUN-TEST-FUZZ-15_RESULTS: "${{steps.run-test-fuzz-15.outputs.result}}"
+        RUN-TEST-FUZZ-30_RESULTS: "${{steps.run-test-fuzz-30.outputs.result}}"
+        RUN-TEST-FUZZ-75_RESULTS: "${{steps.run-test-fuzz-75.outputs.result}}"
+      with:
+        runners: run-test-fuzz-5,run-test-fuzz-15,run-test-fuzz-30,run-test-fuzz-75

@@ -1,0 +1,2 @@
+/usr/bin/ar qc libarrays_lib.a CMakeFiles/arrays_lib.dir/arrays/arrays.cpp.o
+/usr/bin/ranlib libarrays_lib.a

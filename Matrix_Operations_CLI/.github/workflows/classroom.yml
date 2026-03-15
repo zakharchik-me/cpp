@@ -1,0 +1,31 @@
+name: Autograding Tests
+'on':
+- push
+- repository_dispatch
+permissions:
+  checks: write
+  actions: read
+  contents: read
+jobs:
+  run-autograding-tests:
+    runs-on: ubuntu-latest
+    if: github.actor != 'github-classroom[bot]'
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v4
+    - name: Run smoke test
+      id: run-smoke-test
+      uses: classroom-resources/autograding-command-grader@v1
+      with:
+        test-name: Run smoke test
+        setup-command: mkdir -p build; cd build; cmake .. -DCMAKE_BUILD_TYPE=Release;
+          cmake --build .;
+        command: cd build; ctest --extra-verbose
+        timeout: 10
+        max-score: 100
+    - name: Autograding Reporter
+      uses: classroom-resources/autograding-grading-reporter@v1
+      env:
+        RUN-SMOKE-TEST_RESULTS: "${{steps.run-smoke-test.outputs.result}}"
+      with:
+        runners: run-smoke-test

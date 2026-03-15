@@ -1,0 +1,75 @@
+name: Autograding Tests
+'on':
+- push
+- repository_dispatch
+permissions:
+  checks: write
+  actions: read
+  contents: read
+jobs:
+  run-autograding-tests:
+    runs-on: ubuntu-latest
+    if: github.actor != 'github-classroom[bot]'
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v4
+    - name: Run unit test template_arguments_compiles
+      id: run-unit-test-template_arguments_compiles
+      uses: classroom-resources/autograding-command-grader@v1
+      with:
+        test-name: Run unit test template_arguments_compiles
+        setup-command: mkdir -p build; cd build; cmake .. -DCMAKE_BUILD_TYPE=Release;
+          cmake --build .;
+        command: cd build; ctest -R template_arguments_compiles
+        timeout: 10
+        max-score: 20
+    - name: Run unit test constructors_compiles
+      id: run-unit-test-constructors_compiles
+      uses: classroom-resources/autograding-command-grader@v1
+      with:
+        test-name: Run unit test constructors_compiles
+        setup-command: mkdir -p build; cd build; cmake .. -DCMAKE_BUILD_TYPE=Release;
+          cmake --build .;
+        command: cd build; ctest -R constructors_compiles
+        timeout: 10
+        max-score: 20
+    - name: Run unit test read_only_operations
+      id: run-unit-test-read_only_operations
+      uses: classroom-resources/autograding-command-grader@v1
+      with:
+        test-name: Run unit test read_only_operations
+        setup-command: mkdir -p build; cd build; cmake .. -DCMAKE_BUILD_TYPE=Release;
+          cmake --build .;
+        command: cd build; ctest -R read_only_operations
+        timeout: 10
+        max-score: 20
+    - name: Run unit test modification_operations
+      id: run-unit-test-modification_operations
+      uses: classroom-resources/autograding-command-grader@v1
+      with:
+        test-name: Run unit test modification_operations
+        setup-command: mkdir -p build; cd build; cmake .. -DCMAKE_BUILD_TYPE=Release;
+          cmake --build .;
+        command: cd build; ctest -R modification_operations
+        timeout: 10
+        max-score: 20
+    - name: Run unit test istring_tests
+      id: run-unit-test-istring_tests
+      uses: classroom-resources/autograding-command-grader@v1
+      with:
+        test-name: Run unit test istring_tests
+        setup-command: mkdir -p build; cd build; cmake .. -DCMAKE_BUILD_TYPE=Release;
+          cmake --build .;
+        command: cd build; ctest -R istring_tests
+        timeout: 10
+        max-score: 20
+    - name: Autograding Reporter
+      uses: classroom-resources/autograding-grading-reporter@v1
+      env:
+        RUN-UNIT-TEST-TEMPLATE_ARGUMENTS_COMPILES_RESULTS: "${{steps.run-unit-test-template_arguments_compiles.outputs.result}}"
+        RUN-UNIT-TEST-CONSTRUCTORS_COMPILES_RESULTS: "${{steps.run-unit-test-constructors_compiles.outputs.result}}"
+        RUN-UNIT-TEST-READ_ONLY_OPERATIONS_RESULTS: "${{steps.run-unit-test-read_only_operations.outputs.result}}"
+        RUN-UNIT-TEST-MODIFICATION_OPERATIONS_RESULTS: "${{steps.run-unit-test-modification_operations.outputs.result}}"
+        RUN-UNIT-TEST-ISTRING_TESTS_RESULTS: "${{steps.run-unit-test-istring_tests.outputs.result}}"
+      with:
+        runners: run-unit-test-template_arguments_compiles,run-unit-test-constructors_compiles,run-unit-test-read_only_operations,run-unit-test-modification_operations,run-unit-test-istring_tests

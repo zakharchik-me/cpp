@@ -1,0 +1,64 @@
+name: Autograding Tests
+'on':
+- push
+- repository_dispatch
+permissions:
+  checks: write
+  actions: read
+  contents: read
+jobs:
+  run-autograding-tests:
+    runs-on: ubuntu-latest
+    if: github.actor != 'github-classroom[bot]'
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v4
+    - name: Run unit test primes
+      id: run-unit-test-primes
+      uses: classroom-resources/autograding-command-grader@v1
+      with:
+        test-name: Run unit test primes
+        setup-command: mkdir -p build; cd build; cmake .. -DCMAKE_BUILD_TYPE=Release;
+          cmake --build .;
+        command: cd build; ctest -R count_primes
+        timeout: 5
+        max-score: 25
+    - name: Run unit test divide
+      id: run-unit-test-divide
+      uses: classroom-resources/autograding-command-grader@v1
+      with:
+        test-name: Run unit test divide
+        setup-command: mkdir -p build; cd build; cmake .. -DCMAKE_BUILD_TYPE=Release;
+          cmake --build .;
+        command: cd build; ctest -R divide
+        timeout: 5
+        max-score: 25
+    - name: Run unit test roman_to_int
+      id: run-unit-test-roman_to_int
+      uses: classroom-resources/autograding-command-grader@v1
+      with:
+        test-name: Run unit test roman_to_int
+        setup-command: mkdir -p build; cd build; cmake .. -DCMAKE_BUILD_TYPE=Release;
+          cmake --build .;
+        command: cd build; ctest -R roman_to_int
+        timeout: 5
+        max-score: 25
+    - name: Run unit test sum_digits
+      id: run-unit-test-sum_digits
+      uses: classroom-resources/autograding-command-grader@v1
+      with:
+        test-name: Run unit test sum_digits
+        setup-command: mkdir -p build; cd build; cmake .. -DCMAKE_BUILD_TYPE=Release;
+          cmake --build .;
+        command: cd build; ctest -R sum_digits
+        timeout: 5
+        max-score: 25
+    - name: Autograding Reporter
+      uses: classroom-resources/autograding-grading-reporter@v1
+      env:
+        RUN-UNIT-TEST-PRIMES_RESULTS: "${{steps.run-unit-test-primes.outputs.result}}"
+        RUN-UNIT-TEST-DIVIDE_RESULTS: "${{steps.run-unit-test-divide.outputs.result}}"
+        RUN-UNIT-TEST-ROMAN_TO_INT_RESULTS: "${{steps.run-unit-test-roman_to_int.outputs.result}}"
+        RUN-UNIT-TEST-SUM_DIGITS_RESULTS: "${{steps.run-unit-test-sum_digits.outputs.result}}"
+      with:
+        runners: run-unit-test-primes,run-unit-test-divide,run-unit-test-roman_to_int,run-unit-test-sum_digits

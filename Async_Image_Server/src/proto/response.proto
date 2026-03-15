@@ -1,0 +1,7 @@
+syntax = "proto3";
+
+package img_server;
+
+message Response {
+	repeated bytes images = 1;
+}

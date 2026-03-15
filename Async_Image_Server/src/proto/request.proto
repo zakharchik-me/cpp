@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+package img_server;
+
+message WaterMark {
+	int32 dx = 1;
+	int32 dy = 2;
+	string text = 3;
+}
+
+message Request {
+	WaterMark watermark = 1;
+	repeated bytes images = 2;
+}

@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/arrays_tests.dir/test_max_square.cpp.o CMakeFiles/arrays_tests.dir/test_sort.cpp.o CMakeFiles/arrays_tests.dir/test_trace.cpp.o CMakeFiles/arrays_tests.dir/test_unique.cpp.o -o arrays_tests  ../src/libarrays_lib.a ../_deps/catch2-build/src/libCatch2Main.a ../_deps/catch2-build/src/libCatch2.a

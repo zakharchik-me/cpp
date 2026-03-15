@@ -1,0 +1,5 @@
+if(EXISTS "/home/daniil/CLionProjects/ITMO_course/cpp24-ha-6-lazy-str-zakharchik-me/build/test/lazy_str_tests_tests-b12d07c.cmake")
+  include("/home/daniil/CLionProjects/ITMO_course/cpp24-ha-6-lazy-str-zakharchik-me/build/test/lazy_str_tests_tests-b12d07c.cmake")
+else()
+  add_test(lazy_str_tests_NOT_BUILT-b12d07c lazy_str_tests_NOT_BUILT-b12d07c)
+endif()

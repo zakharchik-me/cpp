@@ -1,0 +1,239 @@
+Start testing: Feb 08 23:01 MSK
+----------------------------------------------------------
+1/4 Testing: blur_test_5
+1/4 Test: blur_test_5
+Command: "/home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/test/smoke_test.sh" "/home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur" "5%"
+Directory: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/test
+"blur_test_5" start time: Feb 08 23:01 MSK
+Output:
+----------------------------------------------------------
+/home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/test/smoke_test.sh: 11: Bad substitution
+***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -i helena_500x500.bmp -o helena_500x500_out.bmp -r 1
+***** Comparing: compare -fuzz 5% -metric AE /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/test/helena_500x500_filtered_1.bmp helena_500x500_out.bmp helena_500x500_out.bmp.diff.png
+0***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -i helena_500x500.bmp -o helena_500x500_out.bmp -r 5
+***** Comparing: compare -fuzz 5% -metric AE /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/test/helena_500x500_filtered_5.bmp helena_500x500_out.bmp helena_500x500_out.bmp.diff.png
+0***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -i helena_500x500.bmp -o helena_500x500_out.bmp -r 15
+***** Comparing: compare -fuzz 5% -metric AE /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/test/helena_500x500_filtered_15.bmp helena_500x500_out.bmp helena_500x500_out.bmp.diff.png
+0***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -i helena_500x500.bmp -o helena_500x500_out.bmp -r 45
+***** Comparing: compare -fuzz 5% -metric AE /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/test/helena_500x500_filtered_45.bmp helena_500x500_out.bmp helena_500x500_out.bmp.diff.png
+0***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -i helena_500x500.bmp -o helena_500x500_out.bmp -r 151
+***** Comparing: compare -fuzz 5% -metric AE /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/test/helena_500x500_filtered_151.bmp helena_500x500_out.bmp helena_500x500_out.bmp.diff.png
+0***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -o helena_500x500_out.bmp -r 5 -i helena_500x500.bmp
+***** Comparing: compare -fuzz 5% -metric AE /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/test/helena_500x500_filtered_5.bmp helena_500x500_out.bmp helena_500x500_out.bmp.diff.png
+0***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -r 5 -o helena_500x500_out.bmp -i helena_500x500.bmp
+***** Comparing: compare -fuzz 5% -metric AE /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/test/helena_500x500_filtered_5.bmp helena_500x500_out.bmp helena_500x500_out.bmp.diff.png
+0***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -r 5 -i helena_500x500.bmp -o helena_500x500_out.bmp
+***** Comparing: compare -fuzz 5% -metric AE /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/test/helena_500x500_filtered_5.bmp helena_500x500_out.bmp helena_500x500_out.bmp.diff.png
+0***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur 
+missing -i <input.bmp>
+***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -a helena_500x500.bmp -o helena_500x500_out.bmp -r 4
+unknown argument: -a
+***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -a helena_500x500.bmp -o helena_500x500_out.bmp -r -1
+unknown argument: -a
+***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -a helena_500x500.bmp -o helena_500x500_out.bmp -r 0
+unknown argument: -a
+***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -a helena_500x500.bmp -o helena_500x500_out.bmp -r 5
+unknown argument: -a
+***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -i helena_500x500.bmp -a helena_500x500_out.bmp -r 5
+unknown argument: -a
+***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -i helena_500x500.bmp -o helena_500x500_out.bmp -a 5
+unknown argument: -a
+***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -i helena_500x500.bmp -o helena_500x500_out.bmp
+missing -r <kernel_size>
+***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -i helena_500x500.bmp -o helena_500x500_out.bmp -r
+missing value for -r
+***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -i helena_500x500.bmp -r 5
+missing -o <output.bmp>
+***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -i helena_500x500.bmp -o -r 5
+unknown argument: 5
+***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -o helena_500x500_out.bmp -r 5
+missing -i <input.bmp>
+***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -i -o helena_500x500_out.bmp -r 5
+unknown argument: helena_500x500_out.bmp
+Smoke test passed!
+<end of output>
+Test time =   2.32 sec
+----------------------------------------------------------
+Test Passed.
+"blur_test_5" end time: Feb 08 23:01 MSK
+"blur_test_5" time elapsed: 00:00:02
+----------------------------------------------------------
+
+2/4 Testing: blur_test_15
+2/4 Test: blur_test_15
+Command: "/home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/test/smoke_test.sh" "/home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur" "15%"
+Directory: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/test
+"blur_test_15" start time: Feb 08 23:01 MSK
+Output:
+----------------------------------------------------------
+/home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/test/smoke_test.sh: 11: Bad substitution
+***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -i helena_500x500.bmp -o helena_500x500_out.bmp -r 1
+***** Comparing: compare -fuzz 15% -metric AE /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/test/helena_500x500_filtered_1.bmp helena_500x500_out.bmp helena_500x500_out.bmp.diff.png
+0***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -i helena_500x500.bmp -o helena_500x500_out.bmp -r 5
+***** Comparing: compare -fuzz 15% -metric AE /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/test/helena_500x500_filtered_5.bmp helena_500x500_out.bmp helena_500x500_out.bmp.diff.png
+0***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -i helena_500x500.bmp -o helena_500x500_out.bmp -r 15
+***** Comparing: compare -fuzz 15% -metric AE /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/test/helena_500x500_filtered_15.bmp helena_500x500_out.bmp helena_500x500_out.bmp.diff.png
+0***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -i helena_500x500.bmp -o helena_500x500_out.bmp -r 45
+***** Comparing: compare -fuzz 15% -metric AE /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/test/helena_500x500_filtered_45.bmp helena_500x500_out.bmp helena_500x500_out.bmp.diff.png
+0***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -i helena_500x500.bmp -o helena_500x500_out.bmp -r 151
+***** Comparing: compare -fuzz 15% -metric AE /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/test/helena_500x500_filtered_151.bmp helena_500x500_out.bmp helena_500x500_out.bmp.diff.png
+0***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -o helena_500x500_out.bmp -r 5 -i helena_500x500.bmp
+***** Comparing: compare -fuzz 15% -metric AE /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/test/helena_500x500_filtered_5.bmp helena_500x500_out.bmp helena_500x500_out.bmp.diff.png
+0***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -r 5 -o helena_500x500_out.bmp -i helena_500x500.bmp
+***** Comparing: compare -fuzz 15% -metric AE /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/test/helena_500x500_filtered_5.bmp helena_500x500_out.bmp helena_500x500_out.bmp.diff.png
+0***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -r 5 -i helena_500x500.bmp -o helena_500x500_out.bmp
+***** Comparing: compare -fuzz 15% -metric AE /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/test/helena_500x500_filtered_5.bmp helena_500x500_out.bmp helena_500x500_out.bmp.diff.png
+0***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur 
+missing -i <input.bmp>
+***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -a helena_500x500.bmp -o helena_500x500_out.bmp -r 4
+unknown argument: -a
+***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -a helena_500x500.bmp -o helena_500x500_out.bmp -r -1
+unknown argument: -a
+***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -a helena_500x500.bmp -o helena_500x500_out.bmp -r 0
+unknown argument: -a
+***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -a helena_500x500.bmp -o helena_500x500_out.bmp -r 5
+unknown argument: -a
+***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -i helena_500x500.bmp -a helena_500x500_out.bmp -r 5
+unknown argument: -a
+***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -i helena_500x500.bmp -o helena_500x500_out.bmp -a 5
+unknown argument: -a
+***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -i helena_500x500.bmp -o helena_500x500_out.bmp
+missing -r <kernel_size>
+***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -i helena_500x500.bmp -o helena_500x500_out.bmp -r
+missing value for -r
+***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -i helena_500x500.bmp -r 5
+missing -o <output.bmp>
+***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -i helena_500x500.bmp -o -r 5
+unknown argument: 5
+***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -o helena_500x500_out.bmp -r 5
+missing -i <input.bmp>
+***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -i -o helena_500x500_out.bmp -r 5
+unknown argument: helena_500x500_out.bmp
+Smoke test passed!
+<end of output>
+Test time =   2.47 sec
+----------------------------------------------------------
+Test Passed.
+"blur_test_15" end time: Feb 08 23:01 MSK
+"blur_test_15" time elapsed: 00:00:02
+----------------------------------------------------------
+
+3/4 Testing: blur_test_30
+3/4 Test: blur_test_30
+Command: "/home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/test/smoke_test.sh" "/home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur" "30%"
+Directory: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/test
+"blur_test_30" start time: Feb 08 23:01 MSK
+Output:
+----------------------------------------------------------
+/home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/test/smoke_test.sh: 11: Bad substitution
+***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -i helena_500x500.bmp -o helena_500x500_out.bmp -r 1
+***** Comparing: compare -fuzz 30% -metric AE /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/test/helena_500x500_filtered_1.bmp helena_500x500_out.bmp helena_500x500_out.bmp.diff.png
+0***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -i helena_500x500.bmp -o helena_500x500_out.bmp -r 5
+***** Comparing: compare -fuzz 30% -metric AE /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/test/helena_500x500_filtered_5.bmp helena_500x500_out.bmp helena_500x500_out.bmp.diff.png
+0***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -i helena_500x500.bmp -o helena_500x500_out.bmp -r 15
+***** Comparing: compare -fuzz 30% -metric AE /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/test/helena_500x500_filtered_15.bmp helena_500x500_out.bmp helena_500x500_out.bmp.diff.png
+0***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -i helena_500x500.bmp -o helena_500x500_out.bmp -r 45
+***** Comparing: compare -fuzz 30% -metric AE /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/test/helena_500x500_filtered_45.bmp helena_500x500_out.bmp helena_500x500_out.bmp.diff.png
+0***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -i helena_500x500.bmp -o helena_500x500_out.bmp -r 151
+***** Comparing: compare -fuzz 30% -metric AE /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/test/helena_500x500_filtered_151.bmp helena_500x500_out.bmp helena_500x500_out.bmp.diff.png
+0***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -o helena_500x500_out.bmp -r 5 -i helena_500x500.bmp
+***** Comparing: compare -fuzz 30% -metric AE /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/test/helena_500x500_filtered_5.bmp helena_500x500_out.bmp helena_500x500_out.bmp.diff.png
+0***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -r 5 -o helena_500x500_out.bmp -i helena_500x500.bmp
+***** Comparing: compare -fuzz 30% -metric AE /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/test/helena_500x500_filtered_5.bmp helena_500x500_out.bmp helena_500x500_out.bmp.diff.png
+0***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -r 5 -i helena_500x500.bmp -o helena_500x500_out.bmp
+***** Comparing: compare -fuzz 30% -metric AE /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/test/helena_500x500_filtered_5.bmp helena_500x500_out.bmp helena_500x500_out.bmp.diff.png
+0***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur 
+missing -i <input.bmp>
+***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -a helena_500x500.bmp -o helena_500x500_out.bmp -r 4
+unknown argument: -a
+***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -a helena_500x500.bmp -o helena_500x500_out.bmp -r -1
+unknown argument: -a
+***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -a helena_500x500.bmp -o helena_500x500_out.bmp -r 0
+unknown argument: -a
+***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -a helena_500x500.bmp -o helena_500x500_out.bmp -r 5
+unknown argument: -a
+***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -i helena_500x500.bmp -a helena_500x500_out.bmp -r 5
+unknown argument: -a
+***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -i helena_500x500.bmp -o helena_500x500_out.bmp -a 5
+unknown argument: -a
+***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -i helena_500x500.bmp -o helena_500x500_out.bmp
+missing -r <kernel_size>
+***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -i helena_500x500.bmp -o helena_500x500_out.bmp -r
+missing value for -r
+***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -i helena_500x500.bmp -r 5
+missing -o <output.bmp>
+***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -i helena_500x500.bmp -o -r 5
+unknown argument: 5
+***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -o helena_500x500_out.bmp -r 5
+missing -i <input.bmp>
+***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -i -o helena_500x500_out.bmp -r 5
+unknown argument: helena_500x500_out.bmp
+Smoke test passed!
+<end of output>
+Test time =   2.36 sec
+----------------------------------------------------------
+Test Passed.
+"blur_test_30" end time: Feb 08 23:01 MSK
+"blur_test_30" time elapsed: 00:00:02
+----------------------------------------------------------
+
+4/4 Testing: blur_test_75
+4/4 Test: blur_test_75
+Command: "/home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/test/smoke_test.sh" "/home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur" "75%"
+Directory: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/test
+"blur_test_75" start time: Feb 08 23:01 MSK
+Output:
+----------------------------------------------------------
+/home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/test/smoke_test.sh: 11: Bad substitution
+***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -i helena_500x500.bmp -o helena_500x500_out.bmp -r 1
+***** Comparing: compare -fuzz 75% -metric AE /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/test/helena_500x500_filtered_1.bmp helena_500x500_out.bmp helena_500x500_out.bmp.diff.png
+0***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -i helena_500x500.bmp -o helena_500x500_out.bmp -r 5
+***** Comparing: compare -fuzz 75% -metric AE /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/test/helena_500x500_filtered_5.bmp helena_500x500_out.bmp helena_500x500_out.bmp.diff.png
+0***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -i helena_500x500.bmp -o helena_500x500_out.bmp -r 15
+***** Comparing: compare -fuzz 75% -metric AE /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/test/helena_500x500_filtered_15.bmp helena_500x500_out.bmp helena_500x500_out.bmp.diff.png
+0***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -i helena_500x500.bmp -o helena_500x500_out.bmp -r 45
+***** Comparing: compare -fuzz 75% -metric AE /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/test/helena_500x500_filtered_45.bmp helena_500x500_out.bmp helena_500x500_out.bmp.diff.png
+0***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -i helena_500x500.bmp -o helena_500x500_out.bmp -r 151
+***** Comparing: compare -fuzz 75% -metric AE /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/test/helena_500x500_filtered_151.bmp helena_500x500_out.bmp helena_500x500_out.bmp.diff.png
+0***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -o helena_500x500_out.bmp -r 5 -i helena_500x500.bmp
+***** Comparing: compare -fuzz 75% -metric AE /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/test/helena_500x500_filtered_5.bmp helena_500x500_out.bmp helena_500x500_out.bmp.diff.png
+0***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -r 5 -o helena_500x500_out.bmp -i helena_500x500.bmp
+***** Comparing: compare -fuzz 75% -metric AE /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/test/helena_500x500_filtered_5.bmp helena_500x500_out.bmp helena_500x500_out.bmp.diff.png
+0***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -r 5 -i helena_500x500.bmp -o helena_500x500_out.bmp
+***** Comparing: compare -fuzz 75% -metric AE /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/test/helena_500x500_filtered_5.bmp helena_500x500_out.bmp helena_500x500_out.bmp.diff.png
+0***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur 
+missing -i <input.bmp>
+***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -a helena_500x500.bmp -o helena_500x500_out.bmp -r 4
+unknown argument: -a
+***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -a helena_500x500.bmp -o helena_500x500_out.bmp -r -1
+unknown argument: -a
+***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -a helena_500x500.bmp -o helena_500x500_out.bmp -r 0
+unknown argument: -a
+***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -a helena_500x500.bmp -o helena_500x500_out.bmp -r 5
+unknown argument: -a
+***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -i helena_500x500.bmp -a helena_500x500_out.bmp -r 5
+unknown argument: -a
+***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -i helena_500x500.bmp -o helena_500x500_out.bmp -a 5
+unknown argument: -a
+***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -i helena_500x500.bmp -o helena_500x500_out.bmp
+missing -r <kernel_size>
+***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -i helena_500x500.bmp -o helena_500x500_out.bmp -r
+missing value for -r
+***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -i helena_500x500.bmp -r 5
+missing -o <output.bmp>
+***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -i helena_500x500.bmp -o -r 5
+unknown argument: 5
+***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -o helena_500x500_out.bmp -r 5
+missing -i <input.bmp>
+***** Running: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-4-blur-zakharchik-me/build/src/blur -i -o helena_500x500_out.bmp -r 5
+unknown argument: helena_500x500_out.bmp
+Smoke test passed!
+<end of output>
+Test time =   2.69 sec
+----------------------------------------------------------
+Test Passed.
+"blur_test_75" end time: Feb 08 23:01 MSK
+"blur_test_75" time elapsed: 00:00:02
+----------------------------------------------------------
+
+End testing: Feb 08 23:01 MSK

@@ -1,0 +1,703 @@
+Start testing: Feb 08 17:00 MSK
+----------------------------------------------------------
+1/35 Testing: max_square_empty_matrix
+1/35 Test: max_square_empty_matrix
+Command: "/home/daniil/CLionProjects/ITMO_course/cpp25-ha-2-arrays-zakharchik-me/build/test/arrays_tests" "max_square_empty_matrix"
+Directory: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-2-arrays-zakharchik-me/build/test
+"max_square_empty_matrix" start time: Feb 08 17:00 MSK
+Output:
+----------------------------------------------------------
+Filters: "max_square_empty_matrix"
+Randomness seeded to: 461938511
+===============================================================================
+All tests passed (1 assertion in 1 test case)
+
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"max_square_empty_matrix" end time: Feb 08 17:00 MSK
+"max_square_empty_matrix" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/35 Testing: max_square_matrix_1x1
+2/35 Test: max_square_matrix_1x1
+Command: "/home/daniil/CLionProjects/ITMO_course/cpp25-ha-2-arrays-zakharchik-me/build/test/arrays_tests" "max_square_matrix_1x1"
+Directory: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-2-arrays-zakharchik-me/build/test
+"max_square_matrix_1x1" start time: Feb 08 17:00 MSK
+Output:
+----------------------------------------------------------
+Filters: "max_square_matrix_1x1"
+Randomness seeded to: 2959549637
+===============================================================================
+All tests passed (1 assertion in 1 test case)
+
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"max_square_matrix_1x1" end time: Feb 08 17:00 MSK
+"max_square_matrix_1x1" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/35 Testing: max_square_matrix_1x1_zero
+3/35 Test: max_square_matrix_1x1_zero
+Command: "/home/daniil/CLionProjects/ITMO_course/cpp25-ha-2-arrays-zakharchik-me/build/test/arrays_tests" "max_square_matrix_1x1_zero"
+Directory: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-2-arrays-zakharchik-me/build/test
+"max_square_matrix_1x1_zero" start time: Feb 08 17:00 MSK
+Output:
+----------------------------------------------------------
+Filters: "max_square_matrix_1x1_zero"
+Randomness seeded to: 3142825322
+===============================================================================
+All tests passed (1 assertion in 1 test case)
+
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"max_square_matrix_1x1_zero" end time: Feb 08 17:00 MSK
+"max_square_matrix_1x1_zero" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/35 Testing: max_square_matrix_2x2_one
+4/35 Test: max_square_matrix_2x2_one
+Command: "/home/daniil/CLionProjects/ITMO_course/cpp25-ha-2-arrays-zakharchik-me/build/test/arrays_tests" "max_square_matrix_2x2_one"
+Directory: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-2-arrays-zakharchik-me/build/test
+"max_square_matrix_2x2_one" start time: Feb 08 17:00 MSK
+Output:
+----------------------------------------------------------
+Filters: "max_square_matrix_2x2_one"
+Randomness seeded to: 3531933074
+===============================================================================
+All tests passed (1 assertion in 1 test case)
+
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"max_square_matrix_2x2_one" end time: Feb 08 17:00 MSK
+"max_square_matrix_2x2_one" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/35 Testing: max_square_matrix_2x2_one_another
+5/35 Test: max_square_matrix_2x2_one_another
+Command: "/home/daniil/CLionProjects/ITMO_course/cpp25-ha-2-arrays-zakharchik-me/build/test/arrays_tests" "max_square_matrix_2x2_one_another"
+Directory: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-2-arrays-zakharchik-me/build/test
+"max_square_matrix_2x2_one_another" start time: Feb 08 17:00 MSK
+Output:
+----------------------------------------------------------
+Filters: "max_square_matrix_2x2_one_another"
+Randomness seeded to: 3482503085
+===============================================================================
+All tests passed (1 assertion in 1 test case)
+
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"max_square_matrix_2x2_one_another" end time: Feb 08 17:00 MSK
+"max_square_matrix_2x2_one_another" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/35 Testing: max_square_matrix_2x2_two
+6/35 Test: max_square_matrix_2x2_two
+Command: "/home/daniil/CLionProjects/ITMO_course/cpp25-ha-2-arrays-zakharchik-me/build/test/arrays_tests" "max_square_matrix_2x2_two"
+Directory: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-2-arrays-zakharchik-me/build/test
+"max_square_matrix_2x2_two" start time: Feb 08 17:00 MSK
+Output:
+----------------------------------------------------------
+Filters: "max_square_matrix_2x2_two"
+Randomness seeded to: 4085131741
+===============================================================================
+All tests passed (1 assertion in 1 test case)
+
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"max_square_matrix_2x2_two" end time: Feb 08 17:00 MSK
+"max_square_matrix_2x2_two" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/35 Testing: max_square_matrix_2x2_zero
+7/35 Test: max_square_matrix_2x2_zero
+Command: "/home/daniil/CLionProjects/ITMO_course/cpp25-ha-2-arrays-zakharchik-me/build/test/arrays_tests" "max_square_matrix_2x2_zero"
+Directory: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-2-arrays-zakharchik-me/build/test
+"max_square_matrix_2x2_zero" start time: Feb 08 17:00 MSK
+Output:
+----------------------------------------------------------
+Filters: "max_square_matrix_2x2_zero"
+Randomness seeded to: 3652896875
+===============================================================================
+All tests passed (1 assertion in 1 test case)
+
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"max_square_matrix_2x2_zero" end time: Feb 08 17:00 MSK
+"max_square_matrix_2x2_zero" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/35 Testing: max_square_matrix_4x4_three
+8/35 Test: max_square_matrix_4x4_three
+Command: "/home/daniil/CLionProjects/ITMO_course/cpp25-ha-2-arrays-zakharchik-me/build/test/arrays_tests" "max_square_matrix_4x4_three"
+Directory: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-2-arrays-zakharchik-me/build/test
+"max_square_matrix_4x4_three" start time: Feb 08 17:00 MSK
+Output:
+----------------------------------------------------------
+Filters: "max_square_matrix_4x4_three"
+Randomness seeded to: 1896904571
+===============================================================================
+All tests passed (1 assertion in 1 test case)
+
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"max_square_matrix_4x4_three" end time: Feb 08 17:00 MSK
+"max_square_matrix_4x4_three" time elapsed: 00:00:00
+----------------------------------------------------------
+
+9/35 Testing: max_square_matrix_4x4_four
+9/35 Test: max_square_matrix_4x4_four
+Command: "/home/daniil/CLionProjects/ITMO_course/cpp25-ha-2-arrays-zakharchik-me/build/test/arrays_tests" "max_square_matrix_4x4_four"
+Directory: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-2-arrays-zakharchik-me/build/test
+"max_square_matrix_4x4_four" start time: Feb 08 17:00 MSK
+Output:
+----------------------------------------------------------
+Filters: "max_square_matrix_4x4_four"
+Randomness seeded to: 1776352450
+===============================================================================
+All tests passed (1 assertion in 1 test case)
+
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"max_square_matrix_4x4_four" end time: Feb 08 17:00 MSK
+"max_square_matrix_4x4_four" time elapsed: 00:00:00
+----------------------------------------------------------
+
+10/35 Testing: max_square_matrix_5x5_one
+10/35 Test: max_square_matrix_5x5_one
+Command: "/home/daniil/CLionProjects/ITMO_course/cpp25-ha-2-arrays-zakharchik-me/build/test/arrays_tests" "max_square_matrix_5x5_one"
+Directory: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-2-arrays-zakharchik-me/build/test
+"max_square_matrix_5x5_one" start time: Feb 08 17:00 MSK
+Output:
+----------------------------------------------------------
+Filters: "max_square_matrix_5x5_one"
+Randomness seeded to: 3782869989
+===============================================================================
+All tests passed (1 assertion in 1 test case)
+
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"max_square_matrix_5x5_one" end time: Feb 08 17:00 MSK
+"max_square_matrix_5x5_one" time elapsed: 00:00:00
+----------------------------------------------------------
+
+11/35 Testing: max_square_matrix_5x5_one_another
+11/35 Test: max_square_matrix_5x5_one_another
+Command: "/home/daniil/CLionProjects/ITMO_course/cpp25-ha-2-arrays-zakharchik-me/build/test/arrays_tests" "max_square_matrix_5x5_one_another"
+Directory: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-2-arrays-zakharchik-me/build/test
+"max_square_matrix_5x5_one_another" start time: Feb 08 17:00 MSK
+Output:
+----------------------------------------------------------
+Filters: "max_square_matrix_5x5_one_another"
+Randomness seeded to: 3479927057
+===============================================================================
+All tests passed (1 assertion in 1 test case)
+
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"max_square_matrix_5x5_one_another" end time: Feb 08 17:00 MSK
+"max_square_matrix_5x5_one_another" time elapsed: 00:00:00
+----------------------------------------------------------
+
+12/35 Testing: max_square_matrix_5x5_one_yet_another
+12/35 Test: max_square_matrix_5x5_one_yet_another
+Command: "/home/daniil/CLionProjects/ITMO_course/cpp25-ha-2-arrays-zakharchik-me/build/test/arrays_tests" "max_square_matrix_5x5_one_yet_another"
+Directory: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-2-arrays-zakharchik-me/build/test
+"max_square_matrix_5x5_one_yet_another" start time: Feb 08 17:00 MSK
+Output:
+----------------------------------------------------------
+Filters: "max_square_matrix_5x5_one_yet_another"
+Randomness seeded to: 1469563283
+===============================================================================
+All tests passed (1 assertion in 1 test case)
+
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"max_square_matrix_5x5_one_yet_another" end time: Feb 08 17:00 MSK
+"max_square_matrix_5x5_one_yet_another" time elapsed: 00:00:00
+----------------------------------------------------------
+
+13/35 Testing: max_square_matrix_5x5_two
+13/35 Test: max_square_matrix_5x5_two
+Command: "/home/daniil/CLionProjects/ITMO_course/cpp25-ha-2-arrays-zakharchik-me/build/test/arrays_tests" "max_square_matrix_5x5_two"
+Directory: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-2-arrays-zakharchik-me/build/test
+"max_square_matrix_5x5_two" start time: Feb 08 17:00 MSK
+Output:
+----------------------------------------------------------
+Filters: "max_square_matrix_5x5_two"
+Randomness seeded to: 304803411
+===============================================================================
+All tests passed (1 assertion in 1 test case)
+
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"max_square_matrix_5x5_two" end time: Feb 08 17:00 MSK
+"max_square_matrix_5x5_two" time elapsed: 00:00:00
+----------------------------------------------------------
+
+14/35 Testing: max_square_matrix_5x5_two_another
+14/35 Test: max_square_matrix_5x5_two_another
+Command: "/home/daniil/CLionProjects/ITMO_course/cpp25-ha-2-arrays-zakharchik-me/build/test/arrays_tests" "max_square_matrix_5x5_two_another"
+Directory: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-2-arrays-zakharchik-me/build/test
+"max_square_matrix_5x5_two_another" start time: Feb 08 17:00 MSK
+Output:
+----------------------------------------------------------
+Filters: "max_square_matrix_5x5_two_another"
+Randomness seeded to: 4092601131
+===============================================================================
+All tests passed (1 assertion in 1 test case)
+
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"max_square_matrix_5x5_two_another" end time: Feb 08 17:00 MSK
+"max_square_matrix_5x5_two_another" time elapsed: 00:00:00
+----------------------------------------------------------
+
+15/35 Testing: max_square_matrix_5x5_three
+15/35 Test: max_square_matrix_5x5_three
+Command: "/home/daniil/CLionProjects/ITMO_course/cpp25-ha-2-arrays-zakharchik-me/build/test/arrays_tests" "max_square_matrix_5x5_three"
+Directory: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-2-arrays-zakharchik-me/build/test
+"max_square_matrix_5x5_three" start time: Feb 08 17:00 MSK
+Output:
+----------------------------------------------------------
+Filters: "max_square_matrix_5x5_three"
+Randomness seeded to: 3867264441
+===============================================================================
+All tests passed (1 assertion in 1 test case)
+
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"max_square_matrix_5x5_three" end time: Feb 08 17:00 MSK
+"max_square_matrix_5x5_three" time elapsed: 00:00:00
+----------------------------------------------------------
+
+16/35 Testing: max_square_matrix_5x5_three_another
+16/35 Test: max_square_matrix_5x5_three_another
+Command: "/home/daniil/CLionProjects/ITMO_course/cpp25-ha-2-arrays-zakharchik-me/build/test/arrays_tests" "max_square_matrix_5x5_three_another"
+Directory: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-2-arrays-zakharchik-me/build/test
+"max_square_matrix_5x5_three_another" start time: Feb 08 17:00 MSK
+Output:
+----------------------------------------------------------
+Filters: "max_square_matrix_5x5_three_another"
+Randomness seeded to: 1280095402
+===============================================================================
+All tests passed (1 assertion in 1 test case)
+
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"max_square_matrix_5x5_three_another" end time: Feb 08 17:00 MSK
+"max_square_matrix_5x5_three_another" time elapsed: 00:00:00
+----------------------------------------------------------
+
+17/35 Testing: max_square_matrix_5x5_zero
+17/35 Test: max_square_matrix_5x5_zero
+Command: "/home/daniil/CLionProjects/ITMO_course/cpp25-ha-2-arrays-zakharchik-me/build/test/arrays_tests" "max_square_matrix_5x5_zero"
+Directory: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-2-arrays-zakharchik-me/build/test
+"max_square_matrix_5x5_zero" start time: Feb 08 17:00 MSK
+Output:
+----------------------------------------------------------
+Filters: "max_square_matrix_5x5_zero"
+Randomness seeded to: 1015642586
+===============================================================================
+All tests passed (1 assertion in 1 test case)
+
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"max_square_matrix_5x5_zero" end time: Feb 08 17:00 MSK
+"max_square_matrix_5x5_zero" time elapsed: 00:00:00
+----------------------------------------------------------
+
+18/35 Testing: sort_empty_array
+18/35 Test: sort_empty_array
+Command: "/home/daniil/CLionProjects/ITMO_course/cpp25-ha-2-arrays-zakharchik-me/build/test/arrays_tests" "sort_empty_array"
+Directory: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-2-arrays-zakharchik-me/build/test
+"sort_empty_array" start time: Feb 08 17:00 MSK
+Output:
+----------------------------------------------------------
+Filters: "sort_empty_array"
+Randomness seeded to: 1450094216
+===============================================================================
+All tests passed (1 assertion in 1 test case)
+
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"sort_empty_array" end time: Feb 08 17:00 MSK
+"sort_empty_array" time elapsed: 00:00:00
+----------------------------------------------------------
+
+19/35 Testing: sort_single_element_array
+19/35 Test: sort_single_element_array
+Command: "/home/daniil/CLionProjects/ITMO_course/cpp25-ha-2-arrays-zakharchik-me/build/test/arrays_tests" "sort_single_element_array"
+Directory: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-2-arrays-zakharchik-me/build/test
+"sort_single_element_array" start time: Feb 08 17:00 MSK
+Output:
+----------------------------------------------------------
+Filters: "sort_single_element_array"
+Randomness seeded to: 741627136
+===============================================================================
+All tests passed (1 assertion in 1 test case)
+
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"sort_single_element_array" end time: Feb 08 17:00 MSK
+"sort_single_element_array" time elapsed: 00:00:00
+----------------------------------------------------------
+
+20/35 Testing: sort_positive_only_element_array
+20/35 Test: sort_positive_only_element_array
+Command: "/home/daniil/CLionProjects/ITMO_course/cpp25-ha-2-arrays-zakharchik-me/build/test/arrays_tests" "sort_positive_only_element_array"
+Directory: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-2-arrays-zakharchik-me/build/test
+"sort_positive_only_element_array" start time: Feb 08 17:00 MSK
+Output:
+----------------------------------------------------------
+Filters: "sort_positive_only_element_array"
+Randomness seeded to: 3366795369
+===============================================================================
+All tests passed (1 assertion in 1 test case)
+
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"sort_positive_only_element_array" end time: Feb 08 17:00 MSK
+"sort_positive_only_element_array" time elapsed: 00:00:00
+----------------------------------------------------------
+
+21/35 Testing: sort_negative_only_element_array
+21/35 Test: sort_negative_only_element_array
+Command: "/home/daniil/CLionProjects/ITMO_course/cpp25-ha-2-arrays-zakharchik-me/build/test/arrays_tests" "sort_negative_only_element_array"
+Directory: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-2-arrays-zakharchik-me/build/test
+"sort_negative_only_element_array" start time: Feb 08 17:00 MSK
+Output:
+----------------------------------------------------------
+Filters: "sort_negative_only_element_array"
+Randomness seeded to: 3433732893
+===============================================================================
+All tests passed (1 assertion in 1 test case)
+
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"sort_negative_only_element_array" end time: Feb 08 17:00 MSK
+"sort_negative_only_element_array" time elapsed: 00:00:00
+----------------------------------------------------------
+
+22/35 Testing: sort_mixed_element_array
+22/35 Test: sort_mixed_element_array
+Command: "/home/daniil/CLionProjects/ITMO_course/cpp25-ha-2-arrays-zakharchik-me/build/test/arrays_tests" "sort_mixed_element_array"
+Directory: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-2-arrays-zakharchik-me/build/test
+"sort_mixed_element_array" start time: Feb 08 17:00 MSK
+Output:
+----------------------------------------------------------
+Filters: "sort_mixed_element_array"
+Randomness seeded to: 549248649
+===============================================================================
+All tests passed (1 assertion in 1 test case)
+
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"sort_mixed_element_array" end time: Feb 08 17:00 MSK
+"sort_mixed_element_array" time elapsed: 00:00:00
+----------------------------------------------------------
+
+23/35 Testing: sort_duplicate_element_array
+23/35 Test: sort_duplicate_element_array
+Command: "/home/daniil/CLionProjects/ITMO_course/cpp25-ha-2-arrays-zakharchik-me/build/test/arrays_tests" "sort_duplicate_element_array"
+Directory: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-2-arrays-zakharchik-me/build/test
+"sort_duplicate_element_array" start time: Feb 08 17:00 MSK
+Output:
+----------------------------------------------------------
+Filters: "sort_duplicate_element_array"
+Randomness seeded to: 572800888
+===============================================================================
+All tests passed (1 assertion in 1 test case)
+
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"sort_duplicate_element_array" end time: Feb 08 17:00 MSK
+"sort_duplicate_element_array" time elapsed: 00:00:00
+----------------------------------------------------------
+
+24/35 Testing: sort_sorted_element_array
+24/35 Test: sort_sorted_element_array
+Command: "/home/daniil/CLionProjects/ITMO_course/cpp25-ha-2-arrays-zakharchik-me/build/test/arrays_tests" "sort_sorted_element_array"
+Directory: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-2-arrays-zakharchik-me/build/test
+"sort_sorted_element_array" start time: Feb 08 17:00 MSK
+Output:
+----------------------------------------------------------
+Filters: "sort_sorted_element_array"
+Randomness seeded to: 1447959247
+===============================================================================
+All tests passed (1 assertion in 1 test case)
+
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"sort_sorted_element_array" end time: Feb 08 17:00 MSK
+"sort_sorted_element_array" time elapsed: 00:00:00
+----------------------------------------------------------
+
+25/35 Testing: sort_inv_sorted_element_array
+25/35 Test: sort_inv_sorted_element_array
+Command: "/home/daniil/CLionProjects/ITMO_course/cpp25-ha-2-arrays-zakharchik-me/build/test/arrays_tests" "sort_inv_sorted_element_array"
+Directory: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-2-arrays-zakharchik-me/build/test
+"sort_inv_sorted_element_array" start time: Feb 08 17:00 MSK
+Output:
+----------------------------------------------------------
+Filters: "sort_inv_sorted_element_array"
+Randomness seeded to: 3790324240
+===============================================================================
+All tests passed (1 assertion in 1 test case)
+
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"sort_inv_sorted_element_array" end time: Feb 08 17:00 MSK
+"sort_inv_sorted_element_array" time elapsed: 00:00:00
+----------------------------------------------------------
+
+26/35 Testing: trace_empty_matrix
+26/35 Test: trace_empty_matrix
+Command: "/home/daniil/CLionProjects/ITMO_course/cpp25-ha-2-arrays-zakharchik-me/build/test/arrays_tests" "trace_empty_matrix"
+Directory: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-2-arrays-zakharchik-me/build/test
+"trace_empty_matrix" start time: Feb 08 17:00 MSK
+Output:
+----------------------------------------------------------
+Filters: "trace_empty_matrix"
+Randomness seeded to: 2134695891
+===============================================================================
+All tests passed (1 assertion in 1 test case)
+
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"trace_empty_matrix" end time: Feb 08 17:00 MSK
+"trace_empty_matrix" time elapsed: 00:00:00
+----------------------------------------------------------
+
+27/35 Testing: trace_matrix_1x1
+27/35 Test: trace_matrix_1x1
+Command: "/home/daniil/CLionProjects/ITMO_course/cpp25-ha-2-arrays-zakharchik-me/build/test/arrays_tests" "trace_matrix_1x1"
+Directory: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-2-arrays-zakharchik-me/build/test
+"trace_matrix_1x1" start time: Feb 08 17:00 MSK
+Output:
+----------------------------------------------------------
+Filters: "trace_matrix_1x1"
+Randomness seeded to: 1654532307
+===============================================================================
+All tests passed (1 assertion in 1 test case)
+
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"trace_matrix_1x1" end time: Feb 08 17:00 MSK
+"trace_matrix_1x1" time elapsed: 00:00:00
+----------------------------------------------------------
+
+28/35 Testing: trace_matrix_1x1_negative
+28/35 Test: trace_matrix_1x1_negative
+Command: "/home/daniil/CLionProjects/ITMO_course/cpp25-ha-2-arrays-zakharchik-me/build/test/arrays_tests" "trace_matrix_1x1_negative"
+Directory: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-2-arrays-zakharchik-me/build/test
+"trace_matrix_1x1_negative" start time: Feb 08 17:00 MSK
+Output:
+----------------------------------------------------------
+Filters: "trace_matrix_1x1_negative"
+Randomness seeded to: 198992040
+===============================================================================
+All tests passed (1 assertion in 1 test case)
+
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"trace_matrix_1x1_negative" end time: Feb 08 17:00 MSK
+"trace_matrix_1x1_negative" time elapsed: 00:00:00
+----------------------------------------------------------
+
+29/35 Testing: trace_matrix_2x2
+29/35 Test: trace_matrix_2x2
+Command: "/home/daniil/CLionProjects/ITMO_course/cpp25-ha-2-arrays-zakharchik-me/build/test/arrays_tests" "trace_matrix_2x2"
+Directory: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-2-arrays-zakharchik-me/build/test
+"trace_matrix_2x2" start time: Feb 08 17:00 MSK
+Output:
+----------------------------------------------------------
+Filters: "trace_matrix_2x2"
+Randomness seeded to: 1590241094
+===============================================================================
+All tests passed (1 assertion in 1 test case)
+
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"trace_matrix_2x2" end time: Feb 08 17:00 MSK
+"trace_matrix_2x2" time elapsed: 00:00:00
+----------------------------------------------------------
+
+30/35 Testing: trace_matrix_3x3
+30/35 Test: trace_matrix_3x3
+Command: "/home/daniil/CLionProjects/ITMO_course/cpp25-ha-2-arrays-zakharchik-me/build/test/arrays_tests" "trace_matrix_3x3"
+Directory: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-2-arrays-zakharchik-me/build/test
+"trace_matrix_3x3" start time: Feb 08 17:00 MSK
+Output:
+----------------------------------------------------------
+Filters: "trace_matrix_3x3"
+Randomness seeded to: 2559311064
+===============================================================================
+All tests passed (1 assertion in 1 test case)
+
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"trace_matrix_3x3" end time: Feb 08 17:00 MSK
+"trace_matrix_3x3" time elapsed: 00:00:00
+----------------------------------------------------------
+
+31/35 Testing: trace_matrix_100x100
+31/35 Test: trace_matrix_100x100
+Command: "/home/daniil/CLionProjects/ITMO_course/cpp25-ha-2-arrays-zakharchik-me/build/test/arrays_tests" "trace_matrix_100x100"
+Directory: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-2-arrays-zakharchik-me/build/test
+"trace_matrix_100x100" start time: Feb 08 17:00 MSK
+Output:
+----------------------------------------------------------
+Filters: "trace_matrix_100x100"
+Randomness seeded to: 1828798751
+===============================================================================
+All tests passed (1 assertion in 1 test case)
+
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"trace_matrix_100x100" end time: Feb 08 17:00 MSK
+"trace_matrix_100x100" time elapsed: 00:00:00
+----------------------------------------------------------
+
+32/35 Testing: unique_positive_only_element_array
+32/35 Test: unique_positive_only_element_array
+Command: "/home/daniil/CLionProjects/ITMO_course/cpp25-ha-2-arrays-zakharchik-me/build/test/arrays_tests" "unique_positive_only_element_array"
+Directory: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-2-arrays-zakharchik-me/build/test
+"unique_positive_only_element_array" start time: Feb 08 17:00 MSK
+Output:
+----------------------------------------------------------
+Filters: "unique_positive_only_element_array"
+Randomness seeded to: 2397035559
+===============================================================================
+All tests passed (1 assertion in 1 test case)
+
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"unique_positive_only_element_array" end time: Feb 08 17:00 MSK
+"unique_positive_only_element_array" time elapsed: 00:00:00
+----------------------------------------------------------
+
+33/35 Testing: unique_mixed_element_array
+33/35 Test: unique_mixed_element_array
+Command: "/home/daniil/CLionProjects/ITMO_course/cpp25-ha-2-arrays-zakharchik-me/build/test/arrays_tests" "unique_mixed_element_array"
+Directory: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-2-arrays-zakharchik-me/build/test
+"unique_mixed_element_array" start time: Feb 08 17:00 MSK
+Output:
+----------------------------------------------------------
+Filters: "unique_mixed_element_array"
+Randomness seeded to: 3242455887
+===============================================================================
+All tests passed (1 assertion in 1 test case)
+
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"unique_mixed_element_array" end time: Feb 08 17:00 MSK
+"unique_mixed_element_array" time elapsed: 00:00:00
+----------------------------------------------------------
+
+34/35 Testing: unique_repeat_twice_element_array
+34/35 Test: unique_repeat_twice_element_array
+Command: "/home/daniil/CLionProjects/ITMO_course/cpp25-ha-2-arrays-zakharchik-me/build/test/arrays_tests" "unique_repeat_twice_element_array"
+Directory: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-2-arrays-zakharchik-me/build/test
+"unique_repeat_twice_element_array" start time: Feb 08 17:00 MSK
+Output:
+----------------------------------------------------------
+Filters: "unique_repeat_twice_element_array"
+Randomness seeded to: 1021242323
+===============================================================================
+All tests passed (1 assertion in 1 test case)
+
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"unique_repeat_twice_element_array" end time: Feb 08 17:00 MSK
+"unique_repeat_twice_element_array" time elapsed: 00:00:00
+----------------------------------------------------------
+
+35/35 Testing: unique_single_element_array
+35/35 Test: unique_single_element_array
+Command: "/home/daniil/CLionProjects/ITMO_course/cpp25-ha-2-arrays-zakharchik-me/build/test/arrays_tests" "unique_single_element_array"
+Directory: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-2-arrays-zakharchik-me/build/test
+"unique_single_element_array" start time: Feb 08 17:00 MSK
+Output:
+----------------------------------------------------------
+Filters: "unique_single_element_array"
+Randomness seeded to: 315839468
+===============================================================================
+All tests passed (1 assertion in 1 test case)
+
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"unique_single_element_array" end time: Feb 08 17:00 MSK
+"unique_single_element_array" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Feb 08 17:00 MSK

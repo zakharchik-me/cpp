@@ -1,0 +1,5 @@
+if(EXISTS "/home/daniil/CLionProjects/ITMO_course/cpp25-ha-2-arrays-zakharchik-me/build/test/arrays_tests_tests-b12d07c.cmake")
+  include("/home/daniil/CLionProjects/ITMO_course/cpp25-ha-2-arrays-zakharchik-me/build/test/arrays_tests_tests-b12d07c.cmake")
+else()
+  add_test(arrays_tests_NOT_BUILT-b12d07c arrays_tests_NOT_BUILT-b12d07c)
+endif()

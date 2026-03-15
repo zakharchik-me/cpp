@@ -1,0 +1,23 @@
+Start testing: Feb 05 19:42 MSK
+----------------------------------------------------------
+1/1 Testing: message
+1/1 Test: message
+Command: "/home/daniil/CLionProjects/ITMO_course/cpp25-ha-0-tutorial-zakharchik-me/build/test/tutorial_tests" "message"
+Directory: /home/daniil/CLionProjects/ITMO_course/cpp25-ha-0-tutorial-zakharchik-me/build/test
+"message" start time: Feb 05 19:42 MSK
+Output:
+----------------------------------------------------------
+Filters: "message"
+Randomness seeded to: 3724179326
+===============================================================================
+All tests passed (1 assertion in 1 test case)
+
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"message" end time: Feb 05 19:42 MSK
+"message" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Feb 05 19:42 MSK
